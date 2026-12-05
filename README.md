@@ -1,17 +1,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D13,50:48182B,100:A63860&height=210&section=header&text=Sanjida%20Akter&fontSize=48&fontColor=F6DFE8&animation=fadeIn&fontAlignY=40" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100609,50:240B12,100:480D1C&height=210&section=header&text=Sanjida%20Akter&fontSize=48&fontColor=F4D5D9&fontAlignY=40" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=E85D8C&center=true&vCenter=true&width=650&lines=Software+Engineering;Artificial+Intelligence;Data+Engineering;From+Curiosity+to+Creation" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=B83A53&center=true&vCenter=true&width=650&lines=Software+Engineering;Artificial+Intelligence;Data+Engineering;From+Curiosity+to+Creation" alt="Typing SVG" />
 
 *Engineering intelligent systems. Exploring possibilities. Building with purpose.*
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-24121D?style=for-the-badge&logo=linkedin&logoColor=E85D8C)](https://www.linkedin.com/in/sanjida-a-24a550298/)
-[![GitHub](https://img.shields.io/badge/GitHub-24121D?style=for-the-badge&logo=github&logoColor=E85D8C)](https://github.com/sanjidaakter877)
-[![Email](https://img.shields.io/badge/Email-24121D?style=for-the-badge&logo=gmail&logoColor=E85D8C)](mailto:sanjidaakternuha1101@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-240B12?style=for-the-badge&logoColor=F4D5D9)](https://www.linkedin.com/in/sanjida-a-24a550298/)
+[![GitHub](https://img.shields.io/badge/GitHub-240B12?style=for-the-badge&logo=github&logoColor=B83A53)](https://github.com/sanjidaakter877)
+[![Email](https://img.shields.io/badge/Email-240B12?style=for-the-badge&logo=gmail&logoColor=B83A53)](mailto:sanjidaakternuha1101@gmail.com)
 
 </div>
 
@@ -55,49 +55,49 @@ I build at the intersection of software, intelligence, and data. I'm fascinated 
 
 <img src="https://skillicons.dev/icons?i=java,python,cpp,ts,js,dart,html,css,latex&theme=dark&perline=9" />
 
-![SQL](https://img.shields.io/badge/SQL-24121D?style=flat-square&logoColor=E85D8C)
+![SQL](https://img.shields.io/badge/SQL-240B12?style=flat-square&logoColor=F4D5D9)
 
 ### Frameworks & Development
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,flutter,tailwind,express&theme=dark" />
 
-![JavaFX](https://img.shields.io/badge/JavaFX-48182B?style=flat-square)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-48182B?style=flat-square)
-![Leaflet](https://img.shields.io/badge/Leaflet-48182B?style=flat-square&logo=leaflet&logoColor=F6DFE8)
-![REST API](https://img.shields.io/badge/REST_APIs-48182B?style=flat-square)
+![JavaFX](https://img.shields.io/badge/JavaFX-480D1C?style=flat-square)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-480D1C?style=flat-square)
+![Leaflet](https://img.shields.io/badge/Leaflet-480D1C?style=flat-square&logo=leaflet&logoColor=F4D5D9)
+![REST API](https://img.shields.io/badge/REST_APIs-480D1C?style=flat-square)
 
 ### Data, Cloud & Infrastructure
 
 <img src="https://skillicons.dev/icons?i=aws,postgres,mysql,supabase,vercel&theme=dark" />
 
-![DynamoDB](https://img.shields.io/badge/DynamoDB-24121D?style=flat-square&logo=amazondynamodb&logoColor=E85D8C)
-![SQLite](https://img.shields.io/badge/SQLite-24121D?style=flat-square&logo=sqlite&logoColor=E85D8C)
-![Aurora](https://img.shields.io/badge/AWS_Aurora-24121D?style=flat-square)
-![Serverless](https://img.shields.io/badge/Serverless-24121D?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-24121D?style=flat-square&logoColor=E85D8C)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-240B12?style=flat-square&logo=amazondynamodb&logoColor=B83A53)
+![SQLite](https://img.shields.io/badge/SQLite-240B12?style=flat-square&logo=sqlite&logoColor=B83A53)
+![Aurora](https://img.shields.io/badge/AWS_Aurora-240B12?style=flat-square)
+![Serverless](https://img.shields.io/badge/Serverless-240B12?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-240B12?style=flat-square&logoColor=F4D5D9)
 
 ### AI & Intelligent Systems
 
-![OpenAI](https://img.shields.io/badge/OpenAI-24121D?style=for-the-badge&logo=openai&logoColor=E85D8C)
-![Claude](https://img.shields.io/badge/Claude-24121D?style=for-the-badge&logo=anthropic&logoColor=E85D8C)
-![Gemini](https://img.shields.io/badge/Gemini-24121D?style=for-the-badge&logo=googlegemini&logoColor=E85D8C)
-![Ollama](https://img.shields.io/badge/Ollama-24121D?style=for-the-badge&logo=ollama&logoColor=E85D8C)
+![OpenAI](https://img.shields.io/badge/OpenAI-240B12?style=for-the-badge&logo=openai&logoColor=B83A53)
+![Claude](https://img.shields.io/badge/Claude-240B12?style=for-the-badge&logo=anthropic&logoColor=B83A53)
+![Gemini](https://img.shields.io/badge/Gemini-240B12?style=for-the-badge&logo=googlegemini&logoColor=B83A53)
+![Ollama](https://img.shields.io/badge/Ollama-240B12?style=for-the-badge&logo=ollama&logoColor=B83A53)
 
-![Groq](https://img.shields.io/badge/Groq-8B2948?style=flat-square)
-![Gemma](https://img.shields.io/badge/Gemma-8B2948?style=flat-square)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-8B2948?style=flat-square)
-![Unsloth](https://img.shields.io/badge/Unsloth-8B2948?style=flat-square)
-![LoRA](https://img.shields.io/badge/LoRA-8B2948?style=flat-square)
-![Tavily](https://img.shields.io/badge/Tavily-8B2948?style=flat-square)
-![FHIR](https://img.shields.io/badge/FHIR-8B2948?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-791C32?style=flat-square)
+![Gemma](https://img.shields.io/badge/Gemma-791C32?style=flat-square)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-791C32?style=flat-square)
+![Unsloth](https://img.shields.io/badge/Unsloth-791C32?style=flat-square)
+![LoRA](https://img.shields.io/badge/LoRA-791C32?style=flat-square)
+![Tavily](https://img.shields.io/badge/Tavily-791C32?style=flat-square)
+![FHIR](https://img.shields.io/badge/FHIR-791C32?style=flat-square)
 
 ### Developer Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
 
-![CI/CD](https://img.shields.io/badge/CI%2FCD-48182B?style=flat-square)
-![Testing](https://img.shields.io/badge/Automated_Testing-48182B?style=flat-square)
-![Debugging](https://img.shields.io/badge/Debugging-48182B?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-480D1C?style=flat-square)
+![Testing](https://img.shields.io/badge/Automated_Testing-480D1C?style=flat-square)
+![Debugging](https://img.shields.io/badge/Debugging-480D1C?style=flat-square)
 
 </div>
 
@@ -155,7 +155,7 @@ Built with a hybrid database architecture and serverless APIs.
 
 <div align="center">
 
-[![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-8B2948?style=for-the-badge&logo=github&logoColor=F6DFE8)](https://github.com/sanjidaakter877?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-480D1C?style=for-the-badge&logo=github&logoColor=F4D5D9)](https://github.com/sanjidaakter877?tab=repositories)
 
 </div>
 
@@ -245,12 +245,12 @@ mindset:
 
 `Curiosity.exe is always running...`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=E85D8C&center=true&vCenter=true&width=500&lines=Turning+coffee+into+code...;Turning+data+into+intelligence...;Turning+ideas+into+reality..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=B83A53&center=true&vCenter=true&width=500&lines=Turning+coffee+into+code...;Turning+data+into+intelligence...;Turning+ideas+into+reality..." />
 
 <br/>
 
 *Learning continuously. Engineering thoughtfully. Creating intentionally.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D13,50:48182B,100:A63860&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100609,50:240B12,100:480D1C&height=120&section=footer" width="100%" />
 
 </div>
