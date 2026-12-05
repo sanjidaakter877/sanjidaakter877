@@ -13,8 +13,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=C4B5FD)](https://github.com/sanjidaakter877)
 [![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=C4B5FD)](mailto:sanjidaakternuha1101@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=sanjidaakter877&color=7562A8&style=flat-square&label=PROFILE+VIEWS)
-
 </div>
 
 ---
