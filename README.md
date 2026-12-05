@@ -239,26 +239,6 @@ mindset:
 
 ---
 
-## 08 — GitHub in motion
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sanjidaakter877&show_icons=true&hide_border=true&bg_color=18181B&title_color=C4B5FD&icon_color=A78BFA&text_color=E4E4E7" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjidaakter877&layout=compact&hide_border=true&bg_color=18181B&title_color=C4B5FD&text_color=E4E4E7" width="40%" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=sanjidaakter877&hide_border=true&background=18181B&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=E4E4E7&dates=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF" width="65%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjidaakter877&bg_color=18181B&color=C4B5FD&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="95%" />
-
-</div>
-
----
-
 <div align="center">
 
 ### Think. Build. Learn. Repeat.
