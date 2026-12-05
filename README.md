@@ -1,15 +1,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100609,50:240B12,100:480D1C&height=210&section=header&text=Sanjida%20Akter&fontSize=48&fontColor=F4D5D9&fontAlignY=40" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Sanjida Akter" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=B83A53&center=true&vCenter=true&width=650&lines=Software+Engineering;Artificial+Intelligence;Data+Engineering;From+Curiosity+to+Creation" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=B83A53&center=true&vCenter=true&width=650&lines=Software+Engineering;Artificial+Intelligence;Data+Engineering;From+Curiosity+to+Creation" alt="Animated introduction" />
 
 *Engineering intelligent systems. Exploring possibilities. Building with purpose.*
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-240B12?style=for-the-badge&logoColor=F4D5D9)](https://www.linkedin.com/in/sanjida-a-24a550298/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-240B12?style=for-the-badge&logo=linkedin&logoColor=F4D5D9)](https://www.linkedin.com/in/sanjida-a-24a550298/)
 [![GitHub](https://img.shields.io/badge/GitHub-240B12?style=for-the-badge&logo=github&logoColor=B83A53)](https://github.com/sanjidaakter877)
 [![Email](https://img.shields.io/badge/Email-240B12?style=for-the-badge&logo=gmail&logoColor=B83A53)](mailto:sanjidaakternuha1101@gmail.com)
 
@@ -19,7 +19,7 @@
 
 ## 01 — Behind the code
 
-<img align="right" src="./assets/coding.gif" width="310" alt="Animated Black Cherry developer cartoon" />
+<img align="right" src="./assets/black-cherry.gif" width="340" alt="Animated Black Cherry developer cartoon" />
 
 I'm a Computer Science student with a minor in Data Science at Brooklyn College, CUNY.
 
@@ -245,12 +245,12 @@ mindset:
 
 `Curiosity.exe is always running...`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=B83A53&center=true&vCenter=true&width=500&lines=Turning+coffee+into+code...;Turning+data+into+intelligence...;Turning+ideas+into+reality..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=B83A53&center=true&vCenter=true&width=500&lines=Turning+coffee+into+code...;Turning+data+into+intelligence...;Turning+ideas+into+reality..." alt="Animated closing message" />
 
 <br/>
 
 *Learning continuously. Engineering thoughtfully. Creating intentionally.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100609,50:240B12,100:480D1C&height=120&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" alt="Black Cherry footer" />
 
 </div>
