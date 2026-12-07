@@ -39,7 +39,7 @@ I build at the intersection of software, intelligence, and data. I'm fascinated 
 
 | Organization | Focus |
 | :--- | :--- |
-| **IBM** | Incoming Data Engineering Intern — AI & Analytics, Summer 2027 |
+| **IBM** | Incoming Data Engineering Intern — AI & Analytics, 2027 |
 | **Brooklyn College** | Software Security & Machine Learning Research |
 | **Binder AI** | AI Coaching, LLM Validation & Software Engineering Project |
 | **NYC Department of Education** | Data Analysis, Visualization & Technology Operations |
